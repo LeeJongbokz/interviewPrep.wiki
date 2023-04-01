@@ -1,11 +1,11 @@
 ## Project Information
 [프로젝트 정보 바로가기](https://github.com/f-lab-edu/shoe-auction/wiki/%F0%9F%93%9D-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%A0%95%EB%B3%B4)
 
-## InterviewPrep API GUIDE
-[API 문서 바로가기](https://romaniapeople.github.io/romaniapeople.gihub.io/)
-
 ## Website
 [웹사이트 링크](http://www.interviewprep.kr/)
+
+## InterviewPrep API GUIDE
+[API 문서 바로가기](https://romaniapeople.github.io/romaniapeople.gihub.io/)
 
 ## ERD
 [ERD 바로가기](https://github.com/LeeJongbokz/interviewPrep/wiki/1.-ERD-(DB-%EC%84%A4%EA%B3%84))
