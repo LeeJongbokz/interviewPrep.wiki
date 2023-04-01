@@ -8,7 +8,7 @@
 [카카오 오븐 링크](https://ovenapp.io/view/RBe5vzyXHvDdPJ8BaT2FsTAGRDjHyEi5#kifL5)
 
 ## ERD
-[ERD 바로가기](https://github.com/LeeJongbokz/interviewPrep/wiki/1.-ERD-(DB-%EC%84%A4%EA%B3%84)
+[ERD 바로가기](https://github.com/LeeJongbokz/interviewPrep/wiki/1.-ERD-(DB-%EC%84%A4%EA%B3%84))
 
 ## Usecase : 구현 기능 사전 설계
 [Usecase 바로가기](https://github.com/f-lab-edu/shoe-auction/wiki/3.-UseCase-:-%EA%B8%B0%EB%8A%A5-%EA%B5%AC%ED%98%84-%EC%82%AC%EC%A0%84-%EC%84%A4%EA%B3%84)
